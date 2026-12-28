@@ -1,5 +1,6 @@
 #include <iostream>
 #include <stdint.h>
+#include <string>
 
 #define UPPER_BOUND 100
 
@@ -25,7 +26,7 @@ int main()
         }
         else
         {
-            std::cout << ("%u\n", uiIndex);
+            std::cout << std::to_string(uiIndex) <<"\n";
         }
 
         uiIndex++;
